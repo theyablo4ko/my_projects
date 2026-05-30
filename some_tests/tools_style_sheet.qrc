@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="newPrefix">
+    <file>tools_walpaper.jpg</file>
+  </qresource>
+</RCC>
